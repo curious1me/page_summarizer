@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reader Companion 2.0</title>
+
+    <style>
+        body {
+            width: 340px;
+            padding: 15px;
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            color: #222;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            background: #e0e0e0;
+        }
+
+        button:hover {
+            background: #d0d0d0;
+        }
+
+        button.active {
+            background: #2563eb;
+            color: white;
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: wait;
+        }
+
+        #result, #summaryResult {
+            margin-top: 10px;
+            padding: 12px;
+            background: white;
+            border-radius: 6px;
+            line-height: 1.5;
+            overflow-wrap: anywhere;
+        }
+
+        .section-title {
+            font-weight: bold;
+            margin-top: 16px;
+            margin-bottom: 5px;
+        }
+
+        #summaryStatus {
+            font-size: 12px;
+            color: #555;
+            margin: 8px 0;
+        }
+
+        #streamPreview {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            font-size: 11px;
+            max-height: 130px;
+            overflow-y: auto;
+            background: #f1f1f1;
+            padding: 8px;
+            border-radius: 5px;
+            margin-top: 8px;
+        }
+
+        .summary-heading {
+            font-weight: bold;
+            margin-top: 12px;
+            margin-bottom: 5px;
+            color: #2563eb;
+        }
+
+        .summary-list {
+            padding-left: 20px;
+            margin-top: 5px;
+        }
+
+        .summary-list li {
+            margin-bottom: 6px;
+        }
+
+        .summary-meta {
+            font-size: 11px;
+            color: #666;
+            margin-top: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Reader Companion 2.0</h2>
+
+    <div class="section-title">Text Analysis</div>
+
+    <button id="analyzeBtn">Analyze This Page</button>
+
+    <div id="result">
+        Click Analyze to see page statistics.
+    </div>
+
+    <div class="section-title">AI Page Summarizer</div>
+
+    <button id="summarizeBtn">
+        Summarize This Page
+    </button>
+
+    <div id="summaryStatus">
+        Ready to summarize.
+    </div>
+
+    <div id="streamPreview" hidden></div>
+
+    <div id="summaryResult">
+        Your AI-generated summary will appear here.
+    </div>
+
+    <div class="section-title">Theme Manager</div>
+
+    <button id="normalBtn">Normal Mode</button>
+    <button id="readingBtn">Reading Mode</button>
+    <button id="darkBtn">Dark Mode</button>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>

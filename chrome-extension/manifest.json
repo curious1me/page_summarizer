@@ -1,0 +1,17 @@
+
+{
+  "manifest_version": 3,
+  "name": "Reader Companion",
+  "version": "2.0",
+  "description": "Analyze webpage text and customize its appearance.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+        "http://127.0.0.1:8000/*"
+    ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
